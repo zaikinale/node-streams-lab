@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  color: white;
+  background-color: black;
+}
+
+body {
+  padding: 20px;
+  background: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.shell {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.topbar {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.title {
+  font-size: 22px;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    flex-direction: column;
+  }
+}
+
+.panel {
+  flex: 1;
+  width: 100%;
+  background:  rgb(41, 41, 41);
+  padding: 15px;
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+}
+
+.panel-title {
+  font-size: 16px;
+}
+
+.panel-meta {
+  font-size: 12px;
+  color: white;
+}
+
+.muted {
+  color: white;
+  font-size: 13px;
+}
+
+.media-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.media-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+  font-size: 13px;
+}
+
+.media-item:hover {
+  background:  rgb(41, 41, 41);
+}
+
+.media-item.is-active {
+  background: white;
+  color: black;
+}
+
+.media-item .meta {
+  font-size: 11px;
+  color: white;
+}
+
+.player-stage {
+  margin-top: 15px;
+  padding-top: 12px;
+}
+
+.now-playing {
+  font-size: 12px;
+  color: white;
+  margin-bottom: 8px;
+  word-break: break-all;
+}
+
+.player-media {
+  width: 100%;
+  background: black;
+  display: none;
+}
+
+.player-media.is-visible {
+  display: block;
+}
+
+.toolbar {
+  margin-bottom: 10px;
+}
+
+.files-list {
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 6px;
+  background: black;
+}
+
+.file-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.file-row:hover {
+  background: rgb(41, 41, 41);
+}
+
+.file-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.file-checkbox {
+  cursor: pointer;
+}
+
+.file-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-size: 11px;
+  color: white;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.selected-counter {
+  font-size: 12px;
+  color: white;
+}
+
+.btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background:  rgb(41, 41, 41);
+}
+
+.btn-primary {
+  background: white;
+  color: black;
+}
+
+.btn-primary:hover {
+  background:  rgb(41, 41, 41);
+  color: white;
+}
+
+.btn-ghost {
+  background: black;
+  font-size: 12px;
+  padding: 5px 9px;
+}

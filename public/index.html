@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream & Archive Gateway</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <h1 class="title">Media &amp; File Gateway</h1>
+    </header>
+
+    <main class="grid">
+      <section class="panel" aria-labelledby="player-heading">
+        <div class="panel-head">
+          <h2 class="panel-title" id="player-heading">Range Stream Player</h2>
+          <span class="panel-meta" id="media-count">0 items</span>
+        </div>
+
+        <div class="media-list" id="media-list">
+          <p class="muted">Загрузка списка медиафайлов...</p>
+        </div>
+
+        <div class="player-stage">
+          <div class="now-playing" id="now-playing">Файл не выбран</div>
+          <video class="player-media" id="video-player" controls preload="metadata"></video>
+          <audio class="player-media" id="audio-player" controls preload="metadata"></audio>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="archive-heading">
+        <div class="panel-head">
+          <h2 class="panel-title" id="archive-heading">On-the-Fly ZIP</h2>
+          <span class="panel-meta" id="files-count">0 files</span>
+        </div>
+
+        <form class="archive-form" id="archive-form" method="GET" action="/api/archive">
+          <div class="toolbar">
+            <button class="btn btn-ghost" type="button" id="select-all-btn">Выбрать все</button>
+            <button class="btn btn-ghost" type="button" id="clear-all-btn">Сбросить</button>
+          </div>
+
+          <div class="files-list" id="files-list">
+            <p class="muted">Загрузка списка файлов...</p>
+          </div>
+
+          <div class="form-footer">
+            <span class="selected-counter" id="selected-counter">Выбрано: 0</span>
+            <button class="btn btn-primary" type="submit">Скачать bundle.zip</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
